@@ -1,0 +1,9 @@
+{
+  "name": "FindIt Campus Lost and Found",
+  "short_name": "FindIt",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f8fc",
+  "theme_color": "#14213d",
+  "icons": []
+}
